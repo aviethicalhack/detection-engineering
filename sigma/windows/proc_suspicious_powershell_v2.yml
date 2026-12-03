@@ -1,5 +1,5 @@
 
-title: Suspicious PowerShell Execution with Encoded or Evasive Arguments
+title: Suspicious PowerShell Execution with Encoded Command and Evasion Option
 id: 8f6b3f5d-0c8d-4d8e-9f31-6a7b2e4c9150
 status: experimental
 description: Detects PowerShell process creation with command-line indicators associated with encoded commands or common execution-evasion options.
