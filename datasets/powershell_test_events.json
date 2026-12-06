@@ -76,6 +76,12 @@
     "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
     "CommandLine": "powershell.exe -encodedcom VABLAHMA",
     "expected_match": true
+},
+{
+    "test_id": "T12",
+    "description": "Real Sysmon-observed encoded PowerShell execution",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "CommandLine": "powershell.exe -NoProfile -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEUAbgBjAG8AZABlAGQAIABQAG8AdwBlAHIAUwBoAGUAbABsACAATABhAGIAIABUAGUAcwB0ACcA",
+    "expected_match": true
 }
-
 ]
