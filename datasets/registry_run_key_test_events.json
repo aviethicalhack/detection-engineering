@@ -1,0 +1,58 @@
+﻿[
+  {
+    "test_id": "R01",
+    "description": "HKCU Run key modification",
+    "EventID": 13,
+    "TargetObject": "HKU\\S-1-5-21-REDACTED\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\Updater",
+    "expected_match": true
+  },
+  {
+    "test_id": "R02",
+    "description": "HKCU RunOnce key modification",
+    "EventID": 13,
+    "TargetObject": "HKU\\S-1-5-21-REDACTED\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\Updater",
+    "expected_match": true
+  },
+  {
+    "test_id": "R03",
+    "description": "HKLM Run key modification",
+    "EventID": 13,
+    "TargetObject": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\Updater",
+    "expected_match": true
+  },
+  {
+    "test_id": "R04",
+    "description": "HKLM RunOnce key modification",
+    "EventID": 13,
+    "TargetObject": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce\\Updater",
+    "expected_match": true
+  },
+  {
+    "test_id": "R05",
+    "description": "Ordinary registry value modification",
+    "EventID": 13,
+    "TargetObject": "HKCU\\Software\\DetectionEngineeringLab\\TestValue",
+    "expected_match": false
+  },
+  {
+    "test_id": "R06",
+    "description": "Explorer registry modification",
+    "EventID": 13,
+    "TargetObject": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\Hidden",
+    "expected_match": false
+  },
+  {
+    "test_id": "R07",
+    "description": "Services registry modification",
+    "EventID": 13,
+    "TargetObject": "HKLM\\SYSTEM\\CurrentControlSet\\Services\\ExampleService\\Start",
+    "expected_match": false
+  },
+  {
+    "test_id": "R08",
+    "description": "Unrelated registry modification",
+    "EventID": 12,
+    "TargetObject": "HKCU\\Software\\Example\\TestValue",
+    "expected_match": false
+  }
+]

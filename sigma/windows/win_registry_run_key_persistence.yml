@@ -1,0 +1,25 @@
+﻿title: Windows Registry Run Keys Persistence
+id: 7d9f2a61-4c83-4a72-9b15-6e2f8c1a5037
+status: experimental
+description: Detects modifications to Windows Run and RunOnce registry values that may indicate persistence.
+references:
+    - https://attack.mitre.org/techniques/T1547/001/
+author: Detection Engineering Lab
+date: 2026-12-06
+tags:
+    - attack.persistence
+    - attack.t1547.001
+logsource:
+    product: windows
+    category: registry_set
+detection:
+    selection:
+        EventID: 13
+        TargetObject|contains:
+            - '\Software\Microsoft\Windows\CurrentVersion\Run\'
+            - '\Software\Microsoft\Windows\CurrentVersion\RunOnce\'
+    condition: selection
+falsepositives:
+    - Legitimate software installation or updates
+    - Approved application startup configuration changes
+level: medium
