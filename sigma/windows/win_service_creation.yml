@@ -1,0 +1,24 @@
+title: Windows Service Installation
+id: 6a2f9c81-3d74-4b5e-8f12-9c7d3a5e2041
+status: experimental
+description: Detects newly installed Windows services using System Event ID 7045.
+references:
+    - https://attack.mitre.org/techniques/T1543/003/
+author: Detection Engineering Lab
+date: 2026-12-19
+tags:
+    - attack.persistence
+    - attack.privilege-escalation
+    - attack.t1543.003
+logsource:
+    product: windows
+    service: system
+detection:
+    selection:
+        EventID: 7045
+    condition: selection
+falsepositives:
+    - Legitimate software installation
+    - Windows component installation or updates
+    - Approved service deployment by administrators
+level: low

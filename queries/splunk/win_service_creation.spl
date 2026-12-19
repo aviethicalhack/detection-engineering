@@ -1,0 +1,3 @@
+source="WinEventLog:System" EventCode=7045
+| table _time host source EventCode
+| sort - _time

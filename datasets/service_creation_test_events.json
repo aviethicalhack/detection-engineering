@@ -1,0 +1,50 @@
+[
+  {
+    "test_id": "SC01",
+    "description": "New Windows service installed",
+    "EventID": 7045,
+    "expected_detection": true
+  },
+  {
+    "test_id": "SC02",
+    "description": "Service installed by legitimate software",
+    "EventID": 7045,
+    "expected_detection": true
+  },
+  {
+    "test_id": "SC03",
+    "description": "Service installed during an update",
+    "EventID": 7045,
+    "expected_detection": true
+  },
+  {
+    "test_id": "SC04",
+    "description": "Service installed by an administrator",
+    "EventID": 7045,
+    "expected_detection": true
+  },
+  {
+    "test_id": "SC05",
+    "description": "Service deleted",
+    "EventID": 7046,
+    "expected_detection": false
+  },
+  {
+    "test_id": "SC06",
+    "description": "Service configuration changed",
+    "EventID": 7040,
+    "expected_detection": false
+  },
+  {
+    "test_id": "SC07",
+    "description": "Scheduled task created",
+    "EventID": 4698,
+    "expected_detection": false
+  },
+  {
+    "test_id": "SC08",
+    "description": "User logged on",
+    "EventID": 4624,
+    "expected_detection": false
+  }
+]
