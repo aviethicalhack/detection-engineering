@@ -1,0 +1,51 @@
+
+[
+  {
+    "test_id": "ST01",
+    "description": "Scheduled task creation",
+    "EventID": 4698,
+    "expected_match": true
+  },
+  {
+    "test_id": "ST02",
+    "description": "Another scheduled task creation",
+    "EventID": 4698,
+    "expected_match": true
+  },
+  {
+    "test_id": "ST03",
+    "description": "Administrator scheduled task creation",
+    "EventID": 4698,
+    "expected_match": true
+  },
+  {
+    "test_id": "ST04",
+    "description": "Software installer scheduled task creation",
+    "EventID": 4698,
+    "expected_match": true
+  },
+  {
+    "test_id": "ST05",
+    "description": "Scheduled task deletion",
+    "EventID": 4699,
+    "expected_match": false
+  },
+  {
+    "test_id": "ST06",
+    "description": "Scheduled task update",
+    "EventID": 4702,
+    "expected_match": false
+  },
+  {
+    "test_id": "ST07",
+    "description": "Process creation",
+    "EventID": 1,
+    "expected_match": false
+  },
+  {
+    "test_id": "ST08",
+    "description": "Unrelated Windows Security event",
+    "EventID": 4624,
+    "expected_match": false
+  }
+]

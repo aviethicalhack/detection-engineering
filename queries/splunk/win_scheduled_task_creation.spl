@@ -1,0 +1,4 @@
+
+source="WinEventLog:Security" EventCode=4698
+| table _time host source EventCode
+| sort - _time
