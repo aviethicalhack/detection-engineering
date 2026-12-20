@@ -1,0 +1,8 @@
+index=windows sourcetype="XmlWinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode IN (19, 20, 21)
+| eval WMI_Activity=case(
+    EventCode=19, "WMI Event Filter Created",
+    EventCode=20, "WMI Event Consumer Created",
+    EventCode=21, "WMI Filter-to-Consumer Binding Created"
+)
+| table _time host EventCode WMI_Activity User EventNamespace Name Query Type Destination Consumer Filter
+| sort - _time

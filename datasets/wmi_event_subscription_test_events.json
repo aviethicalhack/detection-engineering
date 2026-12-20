@@ -1,0 +1,50 @@
+[
+  {
+    "test_id": "WMI01",
+    "description": "WMI event filter creation",
+    "EventID": 19,
+    "expected_detection": true
+  },
+  {
+    "test_id": "WMI02",
+    "description": "WMI event consumer creation",
+    "EventID": 20,
+    "expected_detection": true
+  },
+  {
+    "test_id": "WMI03",
+    "description": "WMI filter-to-consumer binding creation",
+    "EventID": 21,
+    "expected_detection": true
+  },
+  {
+    "test_id": "WMI04",
+    "description": "Repeated WMI filter creation",
+    "EventID": 19,
+    "expected_detection": true
+  },
+  {
+    "test_id": "WMI05",
+    "description": "WMI consumer deletion",
+    "EventID": 22,
+    "expected_detection": false
+  },
+  {
+    "test_id": "WMI06",
+    "description": "Windows process creation",
+    "EventID": 1,
+    "expected_detection": false
+  },
+  {
+    "test_id": "WMI07",
+    "description": "Network connection event",
+    "EventID": 3,
+    "expected_detection": false
+  },
+  {
+    "test_id": "WMI08",
+    "description": "Registry modification event",
+    "EventID": 13,
+    "expected_detection": false
+  }
+]

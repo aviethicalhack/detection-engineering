@@ -1,0 +1,26 @@
+title: Windows WMI Event Subscription Creation
+id: 3c7a9e21-5d84-4f62-9b13-8e6d2a5c7041
+status: experimental
+description: Detects WMI event filter, consumer, and binding creation using Sysmon Events 19, 20, and 21.
+references:
+    - https://attack.mitre.org/techniques/T1546/003/
+author: Detection Engineering Lab
+date: 2026-12-20
+tags:
+    - attack.persistence
+    - attack.t1546.003
+logsource:
+    product: windows
+    category: wmi_event
+detection:
+    selection:
+        EventID:
+            - 19
+            - 20
+            - 21
+    condition: selection
+falsepositives:
+    - Legitimate software creating WMI event subscriptions
+    - Administrative monitoring and management tools
+    - Approved enterprise management activity
+level: medium
