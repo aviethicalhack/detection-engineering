@@ -1,0 +1,3 @@
+source="WinEventLog:Security" EventCode=4720
+| table _time host source EventCode TargetUserName TargetDomainName SubjectUserName SubjectDomainName
+| sort - _time

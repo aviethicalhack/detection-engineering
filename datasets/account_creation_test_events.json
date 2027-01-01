@@ -1,0 +1,50 @@
+[
+  {
+    "test_id": "AC01",
+    "description": "Local user account creation",
+    "EventID": 4720,
+    "expected_detection": true
+  },
+  {
+    "test_id": "AC02",
+    "description": "Another local user account creation",
+    "EventID": 4720,
+    "expected_detection": true
+  },
+  {
+    "test_id": "AC03",
+    "description": "User account creation by administrator",
+    "EventID": 4720,
+    "expected_detection": true
+  },
+  {
+    "test_id": "AC04",
+    "description": "User account creation through provisioning",
+    "EventID": 4720,
+    "expected_detection": true
+  },
+  {
+    "test_id": "AC05",
+    "description": "User account enabled",
+    "EventID": 4722,
+    "expected_detection": false
+  },
+  {
+    "test_id": "AC06",
+    "description": "User account deleted",
+    "EventID": 4726,
+    "expected_detection": false
+  },
+  {
+    "test_id": "AC07",
+    "description": "User account password changed",
+    "EventID": 4724,
+    "expected_detection": false
+  },
+  {
+    "test_id": "AC08",
+    "description": "User account modified",
+    "EventID": 4738,
+    "expected_detection": false
+  }
+]
